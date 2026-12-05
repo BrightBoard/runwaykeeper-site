@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-skin="runwaykeeper">
+<head>
+  <meta charset="utf-8">
+  <meta name="design-kit" content="web">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://runwaykeeper-waitlist.domainhound.workers.dev; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#f6f3e9">
+  <meta name="description" content="Runwaykeeper finds your receipts in Gmail and books them in Fiken.">
+  <link rel="canonical" href="https://runwaykeeper.com/">
+  <meta property="og:title" content="Your receipts and books, done for you.">
+  <meta property="og:description" content="Runwaykeeper finds your receipts in Gmail and books them in Fiken.">
+  <meta property="og:url" content="https://runwaykeeper.com/">
+  <meta property="og:image" content="https://runwaykeeper.com/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Runwaykeeper</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="structure.css">
+  <link rel="stylesheet" href="focal.css">
+  <link id="skin" rel="stylesheet" href="skins/runwaykeeper.css">
+  <script defer src="waitlist.js"></script>
+</head>
+<body class="kit-layout paper-page">
+  <header class="mast" data-section="header">
+    <div class="wrap mast-inner">
+      <div class="brand">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <path fill="currentColor" fill-rule="evenodd" d="M28 0H40L64 24V36C64 52 52 64 36 64H28C12 64 0 52 0 36V28C0 12 12 0 28 0Z M28 8H36L56 28V36Q56 44 52 48L40 16H24L12 48Q8 44 8 36V28Q8 8 28 8Z M28 20H36V32H28Z M28 40H36V56H28Z M16 48H20V56H16Z M44 48H48V56H44Z"/>
+        </svg>
+        <span>Runwaykeeper</span>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="kit-band" data-section="hero" aria-labelledby="hero-title">
+      <div class="wrap kit-hero">
+        <div class="stack">
+          <h1 id="hero-title">Your receipts and books, <em>done for you.</em></h1>
+          <p class="subline">Runwaykeeper finds your receipts in Gmail and books them in Fiken.</p>
+          <form data-endpoint="https://runwaykeeper-waitlist.domainhound.workers.dev/waitlist" method="post" novalidate>
+            <div class="watch-field">
+              <label for="hero-email">Work email</label>
+              <div class="switcher">
+                <input id="hero-email" name="email" type="email" autocomplete="email" required aria-describedby="waitlist-note">
+                <button class="action" type="submit">Join the waitlist</button>
+              </div>
+            </div>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" hidden>
+            <p class="watch-status" role="status" aria-live="polite"></p>
+            <noscript><p class="small watch-note">Turn on JavaScript to join the waitlist.</p></noscript>
+          </form>
+          <p class="small watch-note" id="waitlist-note">For companies on Fiken and Folio. We email you once, when your spot opens.</p>
+        </div>
+        <figure data-hero-object>
+          <div class="receipt-stage">
+            <div class="back-sheet sheet-one" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="back-sheet sheet-two" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="price-card">
+              <header class="stamp"><span>SPACESHIP.COM</span><svg class="thermal-bars" aria-hidden="true" viewBox="0 0 99 16" preserveAspectRatio="none"><path fill="currentColor" d="M0 0h2v16h-2z M4 0h1v16h-1z M6 0h1v16h-1z M8 0h3v16h-3z M13 0h2v16h-2z M16 0h1v16h-1z M18 0h4v16h-4z M24 0h2v16h-2z M27 0h1v16h-1z M29 0h2v16h-2z M33 0h3v16h-3z M37 0h1v16h-1z M39 0h1v16h-1z M42 0h2v16h-2z M45 0h4v16h-4z M50 0h1v16h-1z M53 0h2v16h-2z M56 0h3v16h-3z M60 0h1v16h-1z M63 0h1v16h-1z M65 0h2v16h-2z M68 0h1v16h-1z M71 0h3v16h-3z M75 0h2v16h-2z M78 0h1v16h-1z M81 0h4v16h-4z M86 0h2v16h-2z M89 0h1v16h-1z M92 0h2v16h-2z M95 0h3v16h-3z"/></svg></header>
+              <div class="price-total">
+                <strong>85.52 <span class="currency">NOK</span></strong>
+                <span class="mono small">Paid <time datetime="2026-11-26">26 Nov 2026</time></span>
+              </div>
+              <ul class="checks" role="list">
+                <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10 4 4 9-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Receipt found in Gmail</li>
+                <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10 4 4 9-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Matched to the Folio card payment</li>
+                <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10 4 4 9-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="booking"><strong>Booked in Fiken</strong> <span><span class="sr-only">· </span>Software (6553)</span></span></li>
+              </ul>
+            </div>
+          </div>
+          <figcaption class="small">Real booking for BrightBoard AS, <time datetime="2026-12-03">3 Dec 2026</time>.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="kit-band" data-section="pain" aria-labelledby="pain-title">
+      <div class="wrap split">
+        <h2 id="pain-title">Every payment wants a receipt.</h2>
+        <p class="lead-text">Card payments need a receipt, a category and a voucher in Fiken. The receipts hide in two inboxes and supplier portals. Miss one and VAT and year-end go wrong.</p>
+      </div>
+    </section>
+    <section class="kit-band" data-section="steps" aria-labelledby="steps-title">
+      <div class="wrap">
+        <h2 id="steps-title">How it works</h2>
+        <ol class="step-list numbered" role="list">
+          <li><p>Connect Fiken, Folio and Gmail.</p></li>
+          <li><p>Runwaykeeper finds each receipt and books it.</p></li>
+          <li><p>You sign with BankID.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="kit-band" data-section="proof" aria-labelledby="proof-title">
+      <div class="wrap split">
+        <h2 id="proof-title">A real morning</h2>
+        <div class="stack">
+          <p>On <time datetime="2026-12-03">3 December 2026</time>, three Spaceship receipts were booked in Fiken and categorised in Folio for BrightBoard AS by <strong>10:37</strong>. No one had to open Fiken.</p>
+          <p class="small">Runwaykeeper also tells you how many months your cash lasts.</p>
+        </div>
+      </div>
+    </section>
+    <section class="kit-band" data-section="faq">
+      <div class="wrap faq-grid">
+        <dl>
+          <dt>Which systems?</dt>
+          <dd>Folio for bank and cards, Fiken for the books, Gmail for receipts.</dd>
+        </dl>
+        <dl>
+          <dt>Does it file or pay for me?</dt>
+          <dd>No. You sign and pay with BankID.</dd>
+        </dl>
+      </div>
+    </section>
+    <section class="kit-band" data-section="cta" aria-labelledby="cta-title">
+      <div class="wrap split">
+        <h2 id="cta-title">Stop chasing receipts.</h2>
+        <form data-endpoint="https://runwaykeeper-waitlist.domainhound.workers.dev/waitlist" method="post" novalidate>
+          <div class="watch-field">
+            <label for="closing-email">Work email</label>
+            <div class="switcher">
+              <input id="closing-email" name="email" type="email" autocomplete="email" required aria-describedby="closing-waitlist-note">
+              <button class="action" type="submit">Join the waitlist</button>
+            </div>
+          </div>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" hidden>
+          <p class="watch-status" role="status" aria-live="polite"></p>
+          <noscript><p class="small watch-note">Turn on JavaScript to join the waitlist.</p></noscript>
+          <p class="small watch-note" id="closing-waitlist-note">For companies on Fiken and Folio. We email you once, when your spot opens.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot" data-section="footer">
+    <div class="wrap foot">
+      <p>Runwaykeeper is made by BrightBoard AS, Oslo · <a href="privacy/index.html">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
